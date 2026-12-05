@@ -132,6 +132,20 @@ section{padding:76px 32px;}
   font-size:12.5px; padding:6px 12px; border-radius:20px;
 }
 
+/* ---------- MRO categories ---------- */
+a.sol-card-link{display:flex; flex-direction:column; color:inherit; text-decoration:none; transition:border-color .15s, box-shadow .15s;}
+a.sol-card-link:hover{border-color:var(--navy); box-shadow:0 6px 18px rgba(16,37,66,.08);}
+.sol-card-link ul{flex:1;}
+.sol-more{display:inline-block; margin-top:14px; font-size:13px; font-weight:600; color:var(--navy);}
+.sol-also{max-width:1080px; margin:28px auto 0; text-align:center; color:var(--text-muted); font-size:14px;}
+.sol-also strong{color:var(--navy);}
+.sol-jump{padding-top:28px; padding-bottom:0;}
+.sol-jump .chip-row{justify-content:center; max-width:900px; margin:0 auto;}
+a.chip-link{color:var(--navy); font-weight:600; text-decoration:none; background:var(--white);}
+a.chip-link:hover{border-color:var(--navy);}
+.sol-cat{scroll-margin-top:90px;}
+.sol-cat .section-head.left{max-width:900px; margin:0 auto 36px;}
+
 /* ---------- industries ---------- */
 .industries{background:var(--navy); color:var(--white); text-align:center;}
 .industries .section-head h2{color:var(--white);}
